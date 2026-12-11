@@ -184,4 +184,34 @@ Compound Interest = P(1 + R/100)t
 
 °C (°F-32) × 5/9
 
-MA TA
+17.WAP to swap two number
+#include<stdio.h>
+int main(){
+	int a=5;
+	int b=10;
+	printf("before swapping value of a and b is %d \n%d\n",a,b);
+	int c;
+	c=a;
+	a=b;
+	b=c;
+	printf("after swapping value of a is %d\n",a);
+	printf("after swapping valur of b is %d",b);
+	return 0;
+}
+	
+18. Create a program that takes two numbers and shows result of all arithmetic operators (+,-,*,/,%).
+#include<stdio.h>
+int main(){
+	int a,b;
+	printf("enter 2 number");
+	scanf("%d %d",&a,&b);
+	printf("a is %d \n b is %d\n",a,b);
+	printf("arithmetic operation\n");
+	printf("%d\n",a+b);
+	printf("%d\n",a-b);
+	printf("%d",a*b);
+	printf("%d",a/b);
+	printf("%d",a%b);
+	return 0;
+}
+	
