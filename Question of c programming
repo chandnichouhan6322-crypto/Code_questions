@@ -176,13 +176,41 @@ Area of triangle = 2*B*H
 
 Simple Interest = (P x T x R)/100
 
+#include<stdio.h>
+int main(){
+	float p,si,r,t;
+	printf("enter principle amount");
+	scanf("%f",&p);
+	printf("enter rate of interest");
+	scanf("%f",&r);
+	printf("enter time");
+	scanf("%f",&t);
+    si=(p*r*t)/100;
+    printf("Simple interest will be %f",si);
+	return 0;
+}
+
 15. Create a program to calculate Compound interest.
 
 Compound Interest = P(1 + R/100)t
 
+#include<stdio.h>
+int main(){
+	float p,CI,r,t;
+	printf("enter principle amount");
+	scanf("%f",&p);
+	printf("enter rate of interest");
+	scanf("%f",&r);
+	printf("enter time");
+	scanf("%f",&t);
+    CI=p*(1+r/100)*t;
+    printf("Compound interest will be %f",CI);
+	return 0;
+}
 16. Create a program to convert Fahrenheit to Celsius
 
 °C (°F-32) × 5/9
+
 
 17.WAP to swap two number
 #include<stdio.h>
@@ -214,4 +242,17 @@ int main(){
 	printf("%d",a%b);
 	return 0;
 }
+
+19.WAP to print area of triangle 
+#include<stdio.h>
+int main(){
+	int ar_of_tri;
+	int b=8,h=12;
+	ar_of_tri=(b* h)/2;
+	printf("area of triangle is %d",ar_of_tri);
+	return 0;
+}
+
+
+
 	
